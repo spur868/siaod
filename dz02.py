@@ -272,7 +272,7 @@ def main() -> None:
     ap.add_argument("--outdir", default="results")
     args = ap.parse_args()
 
-    seed = 30 + 15
+    seed = 45
     random.seed(seed)
     self_check()
     run_experiment(seed, args.outdir)
